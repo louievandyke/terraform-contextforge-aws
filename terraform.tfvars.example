@@ -1,0 +1,21 @@
+aws_region   = "us-east-1"
+project_name = "contextforge"
+
+# SSH key pair name (auto-generated, saved to ./<name>.pem)
+# ssh_key_name = "contextforge-key"
+
+# Node sizing
+server_instance_type = "t3.medium"
+small_instance_type  = "t3.large"
+large_instance_type  = "c6i.2xlarge"
+
+# Scale
+small_client_count = 1
+large_client_count = 1
+
+# Set true for GPU inference (uses g5.xlarge instead of large_instance_type)
+use_gpu = false
+
+# Restrict access (recommended)
+# allowed_ssh_cidrs = ["1.2.3.4/32"]
+# allowed_web_cidrs = ["0.0.0.0/0"]
